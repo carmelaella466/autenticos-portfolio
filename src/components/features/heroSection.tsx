@@ -1,4 +1,4 @@
-import shan from "@/components/images/shan.jpg"
+import jaina from "@/components/images/jaina.jpg"
 import instagram from "@/components/images/instagram.svg"
 import facebook from "@/components/images/facebook.webp"
 import tiktok from "@/components/images/tiktok.png"
@@ -10,13 +10,14 @@ export function HomeSectiom() {
     flex
     items-center
     justify-center
-    w-11
-    h-11
-    rounded-lg
-    bg-slate-800/70
+    w-10
+    h-10
+    rounded-md
     border
     border-slate-700
-    hover:bg-cyan-500
+    bg-slate-900
+    text-slate-300
+    hover:text-cyan-400
     hover:border-cyan-400
     hover:-translate-y-1
     transition-all
@@ -32,81 +33,41 @@ export function HomeSectiom() {
       className="
         relative
         min-h-[calc(100vh-80px)]
+        bg-[#06101d]
         overflow-hidden
-        bg-[#07111f]
         px-5
-        py-16
+        py-14
+        pb-24
         sm:px-8
-        lg:px-16
-        xl:px-24
+        lg:px-14
       "
     >
 
-      {/* Background Glow */}
-
       <div
         className="
           absolute
-          -top-40
-          -right-40
-          w-[500px]
-          h-[500px]
-          rounded-full
-          bg-cyan-500/10
-          blur-[120px]
+          inset-0
+          bg-[radial-gradient(circle_at_80%_20%,rgba(34,211,238,0.08),transparent_30%),radial-gradient(circle_at_10%_80%,rgba(59,130,246,0.08),transparent_30%)]
         "
       />
 
       <div
         className="
           absolute
-          -bottom-40
-          -left-40
-          w-[500px]
-          h-[500px]
-          rounded-full
-          bg-blue-600/10
-          blur-[120px]
+          inset-0
+          opacity-[0.025]
+          bg-[linear-gradient(#94a3b8_1px,transparent_1px),linear-gradient(90deg,#94a3b8_1px,transparent_1px)]
+          bg-[size:45px_45px]
         "
       />
-
-      {/* Decorative Lines */}
-
-      <div
-        className="
-          absolute
-          top-24
-          left-10
-          hidden
-          lg:block
-          w-24
-          h-px
-          bg-cyan-400/30
-        "
-      />
-
-      <div
-        className="
-          absolute
-          bottom-24
-          right-10
-          hidden
-          lg:block
-          w-24
-          h-px
-          bg-blue-400/30
-        "
-      />
-
-      {/* Main Container */}
 
       <div
         className="
           relative
           z-10
           max-w-[1200px]
-          min-h-[650px]
           mx-auto
+          min-h-[650px]
           flex
           items-center
         "
@@ -117,95 +78,85 @@ export function HomeSectiom() {
             w-full
             grid
             grid-cols-1
-            lg:grid-cols-[55%_45%]
-            gap-12
-            lg:gap-4
+            lg:grid-cols-[58%_42%]
             items-center
+            gap-12
+            lg:gap-16
           "
         >
-
-          {/* LEFT CONTENT */}
 
           <div
             className="
               order-2
               lg:order-1
-              flex
-              flex-col
-              justify-center
               text-center
               lg:text-left
             "
           >
 
-            {/* Small Label */}
-
             <div
               className="
-                flex
+                inline-flex
                 items-center
-                justify-center
-                lg:justify-start
                 gap-3
-                mb-6
+                px-4
+                py-2
+                rounded-full
+                border
+                border-cyan-400/20
+                bg-cyan-400/5
               "
             >
 
               <span
                 className="
-                  w-10
-                  h-px
+                  w-2
+                  h-2
+                  rounded-full
                   bg-cyan-400
+                  shadow-[0_0_12px_rgba(34,211,238,0.9)]
                 "
               />
 
               <span
                 className="
-                  text-cyan-400
-                  text-sm
-                  font-semibold
-                  tracking-[0.25em]
-                  uppercase
+                  text-xs
+                  sm:text-sm
+                  font-medium
+                  tracking-wide
+                  text-cyan-300
                 "
               >
-                Welcome
+                INFORMATION TECHNOLOGY STUDENT
               </span>
 
             </div>
 
-            {/* Heading */}
-
             <h1
               className="
+                mt-7
                 text-5xl
                 sm:text-6xl
                 lg:text-7xl
                 xl:text-8xl
                 font-black
-                leading-[0.95]
+                leading-[0.9]
                 tracking-tight
                 text-white
               "
             >
-              Hi, I'm
+              JAINA CLOUIE
 
               <span
                 className="
                   block
-                  mt-2
-                  bg-gradient-to-r
-                  from-cyan-400
-                  via-blue-400
-                  to-indigo-400
-                  bg-clip-text
-                  text-transparent
+                  text-cyan-400
                 "
               >
-                SHAN DEGOLACION
+                CANILIO
               </span>
-            </h1>
 
-            {/* Course */}
+            </h1>
 
             <div
               className="
@@ -218,39 +169,27 @@ export function HomeSectiom() {
               "
             >
 
-              <div
+              <span
                 className="
-                  px-4
-                  py-2
+                  w-16
+                  h-1
                   rounded-full
-                  border
-                  border-cyan-400/20
-                  bg-cyan-400/5
-                  text-cyan-300
-                  text-sm
-                  font-semibold
-                  tracking-wide
+                  bg-cyan-400
                 "
-              >
-                BSIT 3-D
-              </div>
-
-              <span className="text-slate-600">
-                •
-              </span>
+              />
 
               <span
                 className="
-                  text-slate-400
                   text-sm
+                  sm:text-base
+                  font-semibold
+                  text-slate-400
                 "
               >
-                Web Development
+                BSIT 3-D
               </span>
 
             </div>
-
-            {/* Description */}
 
             <p
               className="
@@ -260,45 +199,171 @@ export function HomeSectiom() {
                 lg:mx-0
                 text-base
                 sm:text-lg
-                text-slate-400
                 leading-8
+                text-slate-400
               "
             >
-              I am Shan, a Bachelor of Science in
-              Information Technology student at Cordova Public
-              College. I enjoy learning about technology,
-              building websites, and turning ideas into
-              simple and useful digital experiences.
+              Welcome to my personal portfolio. I am Jaina Clouie, a BSIT student who is interested in
+              technology, web development, and creating digital
+              projects. I use this portfolio to showcase my
+              progress, ideas, and work as I continue learning.
             </p>
-
-            {/* Social + Button */}
 
             <div
               className="
-                mt-9
+                mt-8
+                grid
+                grid-cols-1
+                sm:grid-cols-3
+                gap-3
+                max-w-[650px]
+                mx-auto
+                lg:mx-0
+              "
+            >
+
+              <div
+                className="
+                  px-4
+                  py-3
+                  rounded-lg
+                  border
+                  border-slate-800
+                  bg-slate-900/60
+                "
+              >
+                <p
+                  className="
+                    text-xs
+                    text-slate-500
+                    uppercase
+                    tracking-wider
+                  "
+                >
+                  Focus
+                </p>
+
+                <p
+                  className="
+                    mt-1
+                    text-sm
+                    font-semibold
+                    text-slate-200
+                  "
+                >
+                  Web Development
+                </p>
+              </div>
+
+              <div
+                className="
+                  px-4
+                  py-3
+                  rounded-lg
+                  border
+                  border-slate-800
+                  bg-slate-900/60
+                "
+              >
+                <p
+                  className="
+                    text-xs
+                    text-slate-500
+                    uppercase
+                    tracking-wider
+                  "
+                >
+                  Status
+                </p>
+
+                <p
+                  className="
+                    mt-1
+                    text-sm
+                    font-semibold
+                    text-cyan-300
+                  "
+                >
+                  Learning
+                </p>
+              </div>
+
+              <div
+                className="
+                  px-4
+                  py-3
+                  rounded-lg
+                  border
+                  border-slate-800
+                  bg-slate-900/60
+                "
+              >
+                <p
+                  className="
+                    text-xs
+                    text-slate-500
+                    uppercase
+                    tracking-wider
+                  "
+                >
+                  School
+                </p>
+
+                <p
+                  className="
+                    mt-1
+                    text-sm
+                    font-semibold
+                    text-slate-200
+                  "
+                >
+                  CPC
+                </p>
+              </div>
+
+            </div>
+
+            <div
+              className="
+                mt-8
                 flex
                 flex-col
                 sm:flex-row
                 items-center
                 justify-center
                 lg:justify-start
-                gap-6
+                gap-5
               "
             >
 
-              {/* Social Icons */}
+              <Button
+                onClick={buttonAbt}
+                color="
+                  px-7
+                  py-3
+                  rounded-lg
+                  bg-cyan-400
+                  text-slate-950
+                  font-bold
+                  shadow-[0_10px_30px_rgba(34,211,238,0.15)]
+                  hover:bg-cyan-300
+                  hover:-translate-y-1
+                  hover:shadow-[0_15px_35px_rgba(34,211,238,0.3)]
+                  transition-all
+                  duration-300
+                "
+                buttontext="View My Profile →"
+              />
 
               <div
                 className="
                   flex
-                  gap-3
+                  gap-2
                 "
               >
 
-                {/* Instagram */}
-
                 <a
-                  href="https://www.instagram.com/shandegolacion?igsh=dzIzdXMzcnI4YzNu&utm_source=qr"
+                  href="https://www.instagram.com/clouiejai_?igsh=NjFtaXFkOWZ1bGp3&utm_source=ig_contact_invite"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -310,25 +375,21 @@ export function HomeSectiom() {
                   />
                 </a>
 
-                {/* Facebook */}
-
                 <a
-                  href="https://www.facebook.com/share/1DR2ZGv9gJ/?mibextid=wwXIfr"
+                  href="https://www.facebook.com/jainaclouiecanillo/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
                 >
                   <img
                     src={facebook}
-                    className="w-6 h-6"
+                    className="w-5 h-5"
                     alt="Facebook"
                   />
                 </a>
 
-                {/* TikTok */}
-
                 <a
-                  href="https://www.tiktok.com/@shandegolacion?_r=1&_d=secCgYIASAHKAESPgo8oL13Pc7Uqv1JquHFRhpFhdFPTOP0zkWNYRmHuvz2AfcepoZD433zFeYYDZcGB9HQI%2FFT0j1EO40TxvGWGgA%3D&_svg=1&checksum=da6caeccdbb6827beff6166ee67a3d072e825b24e90fd76a58d743e50b93b13c&item_author_type=1&reflow_sign_scene=7&rgssign=8.1.KEgiDGtzSfi4AYaL86RBSg&sec_uid=MS4wLjABAAAA46uDWKS9aCWe-2IwVhnBL4iVwyK5b23XpqvNTqGkbnXK_QEAgvWaY6KempUK6ZZ6&sec_user_id=MS4wLjABAAAA46uDWKS9aCWe-2IwVhnBL4iVwyK5b23XpqvNTqGkbnXK_QEAgvWaY6KempUK6ZZ6&share_app_id=1180&share_author_id=6952085705247343617&share_link_id=FB197288-D07B-4DF8-A9E9-C4CA51B6F0A0&share_region=PH&share_scene=1&sharer_language=en&social_share_type=4&source=h5_t&timestamp=1786933291&tt_from=copy&u_code=di59738i05e7kg&ug_btm=b8727%2Cb0&user_id=6952085705247343617&utm_campaign=client_share&utm_medium=ios&utm_source=copy"
+                  href="https://www.tiktok.com/@itsjaii19?_r=1&_t=ZS-98woVCheiyV"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -342,51 +403,15 @@ export function HomeSectiom() {
 
               </div>
 
-              {/* Divider */}
-
-              <div
-                className="
-                  hidden
-                  sm:block
-                  w-px
-                  h-8
-                  bg-slate-700
-                "
-              />
-
-              {/* About Button */}
-
-              <Button
-                onClick={buttonAbt}
-                color="
-                  px-7
-                  py-3
-                  rounded-lg
-                  bg-cyan-500
-                  text-slate-950
-                  font-bold
-                  shadow-[0_10px_30px_rgba(34,211,238,0.2)]
-                  hover:bg-cyan-400
-                  hover:-translate-y-1
-                  hover:shadow-[0_15px_35px_rgba(34,211,238,0.35)]
-                  transition-all
-                  duration-300
-                "
-                buttontext="Explore My Work →"
-              />
-
             </div>
 
           </div>
-
-          {/* RIGHT IMAGE */}
 
           <div
             className="
               order-1
               lg:order-2
               flex
-              items-center
               justify-center
               lg:justify-end
             "
@@ -395,48 +420,43 @@ export function HomeSectiom() {
             <div
               className="
                 relative
-                w-[300px]
+                w-[280px]
                 h-[360px]
-                sm:w-[360px]
+                sm:w-[340px]
                 sm:h-[430px]
-                lg:w-[390px]
+                lg:w-[370px]
                 lg:h-[470px]
               "
             >
 
-              {/* Large Glow */}
-
               <div
                 className="
                   absolute
-                  inset-5
-                  rounded-[3rem]
-                  bg-cyan-400/10
-                  blur-[70px]
+                  inset-10
+                  rounded-full
+                  bg-cyan-400/15
+                  blur-[90px]
                 "
               />
-
-              {/* Outer Frame */}
 
               <div
                 className="
                   absolute
                   inset-0
-                  rounded-[2.5rem]
+                  rounded-[2rem]
                   border
-                  border-cyan-400/20
-                  rotate-3
+                  border-cyan-400/30
+                  translate-x-3
+                  translate-y-3
                 "
               />
-
-              {/* Image */}
 
               <div
                 className="
                   absolute
-                  inset-3
-                  rounded-[2.3rem]
+                  inset-0
                   overflow-hidden
+                  rounded-[2rem]
                   border
                   border-slate-700
                   bg-slate-900
@@ -445,8 +465,8 @@ export function HomeSectiom() {
               >
 
                 <img
-                  src={shan}
-                  alt="Erica Sobiono"
+                  src={jaina}
+                  alt="Shan Degolacion"
                   className="
                     w-full
                     h-full
@@ -457,108 +477,111 @@ export function HomeSectiom() {
                   "
                 />
 
-              </div>
-
-              {/* Top Badge */}
-
-              <div
-                className="
-                  absolute
-                  top-5
-                  -right-3
-                  sm:right-0
-                  px-4
-                  py-2
-                  rounded-full
-                  bg-slate-900
-                  border
-                  border-cyan-400/30
-                  shadow-lg
-                "
-              >
-
-                <span
+                <div
                   className="
-                    flex
-                    items-center
-                    gap-2
-                    text-xs
-                    font-semibold
-                    text-cyan-300
+                    absolute
+                    inset-0
+                    bg-gradient-to-t
+                    from-slate-950/70
+                    via-transparent
+                    to-transparent
                   "
-                >
-
-                  <span
-                    className="
-                      w-2
-                      h-2
-                      rounded-full
-                      bg-cyan-400
-                      shadow-[0_0_10px_rgba(34,211,238,0.9)]
-                    "
-                  />
-
-                  Available for projects
-
-                </span>
+                />
 
               </div>
-
-              {/* Bottom Card */}
 
               <div
                 className="
                   absolute
-                  bottom-6
-                  -left-5
-                  sm:-left-8
+                  -bottom-5
+                  left-5
+                  right-5
+                  sm:left-8
+                  sm:right-8
                   px-5
                   py-4
-                  rounded-2xl
-                  bg-slate-900/90
-                  backdrop-blur-md
+                  rounded-xl
                   border
                   border-slate-700
+                  bg-slate-950/90
+                  backdrop-blur-xl
                   shadow-xl
                 "
               >
 
-                <p
+                <div
                   className="
-                    text-xs
-                    text-slate-500
-                    uppercase
-                    tracking-widest
+                    flex
+                    items-center
+                    justify-between
+                    gap-4
                   "
                 >
-                  Currently
-                </p>
 
-                <p
-                  className="
-                    mt-1
-                    text-sm
-                    font-bold
-                    text-white
-                  "
-                >
-                  Learning & Creating
-                </p>
+                  <div>
+
+                    <p
+                      className="
+                        text-xs
+                        text-slate-500
+                        uppercase
+                        tracking-widest
+                      "
+                    >
+                      Portfolio
+                    </p>
+
+                    <p
+                      className="
+                        mt-1
+                        text-sm
+                        font-bold
+                        text-white
+                      "
+                    >
+                      Jaina Clouie Canilio
+                    </p>
+
+                  </div>
+
+                  <span
+                    className="
+                      flex
+                      items-center
+                      gap-2
+                      text-xs
+                      text-cyan-300
+                    "
+                  >
+
+                    <span
+                      className="
+                        w-2
+                        h-2
+                        rounded-full
+                        bg-cyan-400
+                        shadow-[0_0_10px_rgba(34,211,238,0.9)]
+                      "
+                    />
+
+                    Online
+
+                  </span>
+
+                </div>
 
               </div>
-
-              {/* Decorative Dot */}
 
               <div
                 className="
                   absolute
-                  -bottom-3
-                  right-10
-                  w-5
-                  h-5
+                  -top-5
+                  -right-5
+                  w-12
+                  h-12
                   rounded-full
-                  bg-blue-400
-                  shadow-[0_0_25px_rgba(96,165,250,0.8)]
+                  border
+                  border-cyan-400/30
                 "
               />
 

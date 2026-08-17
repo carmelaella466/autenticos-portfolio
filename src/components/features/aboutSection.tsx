@@ -1,11 +1,11 @@
 export function AboutSection() {
 
   const skills = [
+    { skills: "HTML & CSS" },
+    { skills: "JavaScript" },
     { skills: "React" },
-    { skills: "TypeScript" },
     { skills: "Tailwind CSS" },
     { skills: "Web Design" },
-    { skills: "HTML & CSS" },
   ]
 
   return (
@@ -13,7 +13,7 @@ export function AboutSection() {
       className="
         relative
         min-h-[calc(100vh-80px)]
-        bg-[#07111f]
+        bg-[#120d08]
         px-5
         py-16
         pb-24
@@ -23,8 +23,6 @@ export function AboutSection() {
       "
     >
 
-      {/* ================= BACKGROUND ================= */}
-
       <div
         className="
           absolute
@@ -33,7 +31,7 @@ export function AboutSection() {
           w-[550px]
           h-[550px]
           rounded-full
-          bg-cyan-500/10
+          bg-orange-500/10
           blur-[120px]
         "
       />
@@ -46,13 +44,10 @@ export function AboutSection() {
           w-[550px]
           h-[550px]
           rounded-full
-          bg-blue-600/10
+          bg-amber-500/10
           blur-[120px]
         "
       />
-
-
-      {/* ================= MAIN ================= */}
 
       <main
         className="
@@ -62,8 +57,6 @@ export function AboutSection() {
           mx-auto
         "
       >
-
-        {/* ================= HEADER ================= */}
 
         <div
           className="
@@ -91,13 +84,13 @@ export function AboutSection() {
                 className="
                   w-9
                   h-px
-                  bg-cyan-400
+                  bg-orange-400
                 "
               />
 
               <p
                 className="
-                  text-cyan-400
+                  text-orange-400
                   text-xs
                   sm:text-sm
                   font-semibold
@@ -109,7 +102,6 @@ export function AboutSection() {
               </p>
 
             </div>
-
 
             <h1
               className="
@@ -128,9 +120,9 @@ export function AboutSection() {
                 className="
                   ml-3
                   bg-gradient-to-r
-                  from-cyan-400
-                  via-blue-400
-                  to-indigo-400
+                  from-orange-400
+                  via-amber-400
+                  to-yellow-300
                   bg-clip-text
                   text-transparent
                 "
@@ -141,7 +133,6 @@ export function AboutSection() {
 
           </div>
 
-
           <div
             className="
               hidden
@@ -149,16 +140,13 @@ export function AboutSection() {
               w-32
               h-px
               bg-gradient-to-r
-              from-cyan-400
+              from-orange-400
               to-transparent
               mb-3
             "
           />
 
         </div>
-
-
-        {/* ================= INTRODUCTION ================= */}
 
         <div
           className="
@@ -169,20 +157,18 @@ export function AboutSection() {
           "
         >
 
-          {/* WHO I AM */}
-
           <div
             className="
               rounded-3xl
               border
-              border-slate-800
-              bg-slate-900/50
+              border-stone-800
+              bg-[#1b130c]/70
               backdrop-blur-xl
 
               p-7
               sm:p-9
 
-              hover:border-cyan-400/30
+              hover:border-orange-400/30
               hover:-translate-y-1
 
               transition-all
@@ -207,10 +193,10 @@ export function AboutSection() {
                   items-center
                   justify-center
                   rounded-xl
-                  bg-cyan-400/10
+                  bg-orange-400/10
                   border
-                  border-cyan-400/20
-                  text-cyan-400
+                  border-orange-400/20
+                  text-orange-400
                   font-bold
                 "
               >
@@ -230,29 +216,27 @@ export function AboutSection() {
 
             </div>
 
-
             <p
               className="
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-300
+                text-stone-300
               "
             >
               Hello! My name is{" "}
-              <b className="text-cyan-400">
-                Shan
+              <b className="text-orange-400">
+                Jaina
               </b>
               . I am a{" "}
-              <b className="text-blue-400">
+              <b className="text-amber-400">
                 BSIT student
               </b>
               {" "}at{" "}
-              <b className="text-indigo-400">
+              <b className="text-yellow-400">
                 Cordova Public College
               </b>.
             </p>
-
 
             <p
               className="
@@ -260,19 +244,16 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-400
+                text-stone-400
               "
             >
-              I enjoy learning about technology and creating
-              simple, useful, and creative web projects. I am
-              continuously improving my skills through practice,
-              experimentation, and new projects.
+              I enjoy learning about technology and exploring
+              different ways to create websites and digital
+              projects. I continue to improve my skills through
+              practice, creativity, and hands-on experience.
             </p>
 
           </div>
-
-
-          {/* WHAT I DO */}
 
           <div
             className="
@@ -281,11 +262,11 @@ export function AboutSection() {
               sm:p-9
 
               bg-gradient-to-br
-              from-cyan-600
-              via-blue-600
-              to-indigo-700
+              from-orange-600
+              via-amber-600
+              to-yellow-600
 
-              shadow-[0_20px_50px_rgba(37,99,235,0.2)]
+              shadow-[0_20px_50px_rgba(234,88,12,0.2)]
 
               hover:-translate-y-1
 
@@ -311,7 +292,7 @@ export function AboutSection() {
                   items-center
                   justify-center
                   rounded-xl
-                  bg-white/10
+                  bg-black/10
                   border
                   border-white/20
                   text-white
@@ -334,27 +315,24 @@ export function AboutSection() {
 
             </div>
 
-
             <p
               className="
                 text-base
                 sm:text-lg
                 leading-8
-                text-blue-50
+                text-orange-50
               "
             >
-              I am currently focused on improving my web
-              development skills. I work with React, TypeScript,
-              Tailwind CSS, and other technologies while building
-              projects for school and personal practice.
+              I am focused on developing my skills in web
+              development and creating simple, useful, and
+              responsive websites. I enjoy working with modern
+              technologies while building projects for school
+              and personal learning.
             </p>
 
           </div>
 
         </div>
-
-
-        {/* ================= SKILLS ================= */}
 
         <div className="mt-14">
 
@@ -374,7 +352,7 @@ export function AboutSection() {
                   sm:text-sm
                   uppercase
                   tracking-[0.2em]
-                  text-cyan-400
+                  text-orange-400
                   font-semibold
                 "
               >
@@ -395,21 +373,17 @@ export function AboutSection() {
 
             </div>
 
-
             <div
               className="
                 flex-1
                 h-px
                 bg-gradient-to-r
-                from-cyan-400/50
+                from-orange-400/50
                 to-transparent
               "
             />
 
           </div>
-
-
-          {/* Skill Cards */}
 
           <div
             className="
@@ -435,22 +409,22 @@ export function AboutSection() {
 
                   rounded-xl
 
-                  bg-slate-900/60
+                  bg-[#1b130c]/80
                   border
-                  border-slate-800
+                  border-stone-800
 
                   px-4
                   py-3
 
                   text-center
                   font-semibold
-                  text-slate-300
+                  text-stone-300
 
-                  hover:bg-cyan-500
-                  hover:text-slate-950
-                  hover:border-cyan-400
+                  hover:bg-orange-500
+                  hover:text-white
+                  hover:border-orange-400
                   hover:-translate-y-1
-                  hover:shadow-[0_15px_30px_rgba(34,211,238,0.15)]
+                  hover:shadow-[0_15px_30px_rgba(249,115,22,0.15)]
 
                   transition-all
                   duration-300
@@ -465,9 +439,6 @@ export function AboutSection() {
 
         </div>
 
-
-        {/* ================= GOAL ================= */}
-
         <div
           className="
             relative
@@ -477,17 +448,15 @@ export function AboutSection() {
             rounded-3xl
 
             border
-            border-slate-800
+            border-stone-800
 
-            bg-slate-900/50
+            bg-[#1b130c]/70
             backdrop-blur-xl
 
             p-7
             sm:p-10
           "
         >
-
-          {/* Glow */}
 
           <div
             className="
@@ -497,11 +466,10 @@ export function AboutSection() {
               w-56
               h-56
               rounded-full
-              bg-cyan-400/10
+              bg-orange-400/10
               blur-3xl
             "
           />
-
 
           <div
             className="
@@ -516,13 +484,12 @@ export function AboutSection() {
                 sm:text-sm
                 uppercase
                 tracking-[0.2em]
-                text-blue-400
+                text-amber-400
                 font-semibold
               "
             >
               Looking Ahead
             </p>
-
 
             <h2
               className="
@@ -536,7 +503,6 @@ export function AboutSection() {
               My Goal
             </h2>
 
-
             <p
               className="
                 mt-5
@@ -544,14 +510,14 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-400
+                text-stone-400
               "
             >
-              My goal is to become a better developer by
-              continuing to practice, explore new technologies,
-              and build meaningful projects. I want to strengthen
-              my programming skills and gain more experience in
-              creating modern and user-friendly websites.
+              My goal is to become a skilled developer by
+              continuing to learn, practice, and explore new
+              technologies. I want to improve my programming
+              abilities and create websites that are useful,
+              responsive, and enjoyable to use.
             </p>
 
           </div>

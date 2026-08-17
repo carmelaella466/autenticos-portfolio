@@ -9,13 +9,13 @@ export function Footer() {
         w-full
         min-h-16
 
-        bg-[#07111f]/95
+        bg-[#17110b]/95
         backdrop-blur-xl
 
         border-t
-        border-slate-800
+        border-orange-900/40
 
-        shadow-[0_-4px_30px_rgba(34,211,238,0.08)]
+        shadow-[0_-4px_30px_rgba(251,146,60,0.08)]
 
         px-5
         py-3
@@ -42,34 +42,30 @@ export function Footer() {
         "
       >
 
-        {/* Copyright */}
-
         <p
           className="
-            text-slate-400
+            text-stone-400
             text-xs
             sm:text-sm
-
             font-medium
 
             transition-colors
             duration-300
 
-            hover:text-cyan-300
+            hover:text-orange-300
           "
         >
-          © 2026 <span className="text-cyan-400 font-semibold">Shan</span>
+          © 2026{" "}
+          <span className="text-orange-400 font-semibold">
+            Jaina
+          </span>
         </p>
-
-
-        {/* School Information */}
 
         <p
           className="
-            text-slate-500
+            text-stone-500
             text-xs
             sm:text-sm
-
             font-medium
           "
         >
@@ -77,7 +73,7 @@ export function Footer() {
 
           <span
             className="
-              text-cyan-400
+              text-orange-400
               mx-2
             "
           >

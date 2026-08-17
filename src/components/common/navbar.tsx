@@ -7,18 +7,18 @@ export function Navbar() {
     px-4
     py-2
 
-    text-slate-300
+    text-stone-300
     text-sm
     sm:text-base
     font-semibold
 
     rounded-lg
 
-    hover:text-cyan-300
-    hover:bg-cyan-400/10
+    hover:text-amber-300
+    hover:bg-orange-400/10
     hover:-translate-y-0.5
 
-    hover:shadow-[0_0_18px_rgba(34,211,238,0.2)]
+    hover:shadow-[0_0_18px_rgba(251,146,60,0.2)]
 
     transition-all
     duration-300
@@ -39,13 +39,13 @@ export function Navbar() {
         w-full
         h-16
 
-        bg-[#07111f]/95
+        bg-[#17110b]/95
         backdrop-blur-xl
 
         border-b
-        border-slate-800
+        border-orange-900/40
 
-        shadow-[0_4px_30px_rgba(0,0,0,0.35)]
+        shadow-[0_4px_30px_rgba(0,0,0,0.4)]
       "
     >
 
@@ -63,8 +63,6 @@ export function Navbar() {
           justify-between
         "
       >
-
-        {/* Logo */}
 
         <Link
           to="/"
@@ -86,16 +84,14 @@ export function Navbar() {
           "
         >
 
-          {/* Logo Dot */}
-
           <span
             className="
               w-2.5
               h-2.5
               rounded-full
-              bg-cyan-400
+              bg-orange-400
 
-              shadow-[0_0_12px_rgba(34,211,238,0.8)]
+              shadow-[0_0_12px_rgba(251,146,60,0.8)]
 
               group-hover:scale-125
               transition-transform
@@ -103,32 +99,27 @@ export function Navbar() {
             "
           />
 
-          {/* Name */}
-
           <span
             className="
               bg-gradient-to-r
-              from-cyan-400
-              via-blue-400
-              to-indigo-400
+              from-orange-400
+              via-amber-400
+              to-yellow-300
 
               bg-clip-text
               text-transparent
 
-              group-hover:from-cyan-300
-              group-hover:to-blue-300
+              group-hover:from-orange-300
+              group-hover:to-yellow-200
 
               transition-all
               duration-300
             "
           >
-            Shan
+            Jaina
           </span>
 
         </Link>
-
-
-        {/* Navigation */}
 
         <div
           className="
