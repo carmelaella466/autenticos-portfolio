@@ -401,7 +401,7 @@ export function HomeSectiom() {
               >
 
                 <a
-                  href="https://www.instagram.com/shandegolacion"
+                  href="https://www.instagram.com/wths_ella?igsh=ZHZwMDkxd213M2x4"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -414,7 +414,7 @@ export function HomeSectiom() {
                 </a>
 
                 <a
-                  href="https://www.facebook.com/share/1DR2ZGv9gJ/"
+                  href="https://www.facebook.com/carmelaauthentico"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -427,7 +427,7 @@ export function HomeSectiom() {
                 </a>
 
                 <a
-                  href="https://www.tiktok.com/@shandegolacion"
+                  href="https://www.tiktok.com/@carmelaellasix?_r=1&_d=secCgYIASAHKAESPgo8YbrMXzzOWJ8NDtbDZeXlA2RKNt9EL6j4DXIUFTd8eBvZZAVbnZB6pU8xM98u3opcSQmIJvTHqQNLm%2FVSGgA%3D&_svg=1&checksum=43454bd26718a2c0c2251ed3597fb5f715975d25352f026d772636f2a68130a6&item_author_type=2&panel_source_v2=share_panel&reflow_sign_scene=7&rgssign=8.1.azURjurhLa32wmx-eyUQpA&sec_uid=MS4wLjABAAAA8Bdntcwz3dIUy9m3SoJJ82RQfEn4ThfJATa-7B9XIeJsPr8RLXnHS9B_FjRtdsJ0&sec_user_id=MS4wLjABAAAAySRQRrWaGOja7dTm2MqNvOD87RpWyL2PEfMZnISA6Eok6FJ--vPEcTOxUI3BS-mm&share_app_id=1180&share_author_id=7146425600605324289&share_enter_from=others_homepage&share_link_id=A8BE4F2B-59A6-4591-ADEF-BBD05E6B0ED4&share_region=PH&share_scene=1&sharer_language=en&social_share_type=5&source=h5_t&timestamp=1787111328&tt_from=copy&u_code=die5lmk43di31b&ug_btm=b0%2Cb5836&user_id=6960522029876691970&utm_campaign=client_share&utm_medium=ios&utm_source=copy"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
