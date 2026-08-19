@@ -9,13 +9,13 @@ export function Footer() {
         w-full
         min-h-16
 
-        bg-[#17110b]/95
+        bg-white/90
         backdrop-blur-xl
 
         border-t
-        border-orange-900/40
+        border-purple-100
 
-        shadow-[0_-4px_30px_rgba(251,146,60,0.08)]
+        shadow-[0_-4px_25px_rgba(88,28,135,0.08)]
 
         px-5
         py-3
@@ -24,7 +24,7 @@ export function Footer() {
 
       <div
         className="
-          max-w-[1200px]
+          max-w-[1150px]
           mx-auto
           min-h-10
 
@@ -42,9 +42,11 @@ export function Footer() {
         "
       >
 
+        {/* Copyright */}
+
         <p
           className="
-            text-stone-400
+            text-slate-400
             text-xs
             sm:text-sm
             font-medium
@@ -52,18 +54,27 @@ export function Footer() {
             transition-colors
             duration-300
 
-            hover:text-orange-300
+            hover:text-purple-600
           "
         >
           © 2026{" "}
-          <span className="text-orange-400 font-semibold">
-            Jaina
+
+          <span
+            className="
+              text-purple-600
+              font-semibold
+            "
+          >
+            Carms
           </span>
         </p>
 
+
+        {/* School Information */}
+
         <p
           className="
-            text-stone-500
+            text-slate-400
             text-xs
             sm:text-sm
             font-medium
@@ -73,11 +84,11 @@ export function Footer() {
 
           <span
             className="
-              text-orange-400
+              text-purple-500
               mx-2
             "
           >
-            •
+            |
           </span>
 
           Cordova Public College
